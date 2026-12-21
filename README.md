@@ -9,6 +9,10 @@
   <a href="mailto:marlon@dynaxis.com.br"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
+<p align="center">
+  <img src="./terminal.svg" alt="terminal Debian" width="100%">
+</p>
+
 ---
 
 ### Sobre mim
